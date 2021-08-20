@@ -6,21 +6,22 @@ A baseline confidence of 8/10 means a function is good enough to be included in 
 
 The goal here is to help prioritize work and do an initial release of *some* functionality for user feedback and testing.
 
-| Function | Design | Code | Purpose | L10N req'd | Notes |
-|----------|--------|------|---------|------------|-------|
-|          |        |      |         |            |       |
-|          |        |      |         |            |       |
-|          |        |      |         |            |       |
-|          |        |      |         |            |       |
-|          |        |      |         |            |       |
-|          |        |      |         |            |       |
-|          |        |      |         |            |       |
-|          |        |      |         |            |       |
-|          |        |      |         |            |       |
-|          |        |      |         |            |       |
-|          |        |      |         |            |       |
-|          |        |      |         |            |       |
-|          |        |      |         |            |       |
-|          |        |      |         |            |       |
+| Function | Design | Code | Purpose | Overall | L10N req'd | Notes |
+|----------|--------|------|---------|---------|------------|-------|
+|          |        |      |         |         |            |       |
+|          |        |      |         |         |            |       |
+|          |        |      |         |         |            |       |
+|          |        |      |         |         |            |       |
+|          |        |      |         |         |            |       |
+|          |        |      |         |         |            |       |
+|          |        |      |         |         |            |       |
+|          |        |      |         |         |            |       |
+|          |        |      |         |         |            |       |
+|          |        |      |         |         |            |       |
+|          |        |      |         |         |            |       |
+|          |        |      |         |         |            |       |
+|          |        |      |         |         |            |       |
+|          |        |      |         |         |            |       |
+
 
 
