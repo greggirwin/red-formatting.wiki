@@ -6,16 +6,22 @@ A baseline confidence of 8/10 means a function is good enough to be included in 
 
 The goal here is to help prioritize work and do an initial release of *some* functionality for user feedback and testing.
 
-| Function | Design | Code | Purpose | Overall | L10N req'd | Notes |
-|----------|--------|------|---------|---------|------------|-------|
-|          |        |      |         |         |            |       |
-|          |        |      |         |         |            |       |
-|          |        |      |         |         |            |       |
-|          |        |      |         |         |            |       |
-|          |        |      |         |         |            |       |
-|          |        |      |         |         |            |       |
-|          |        |      |         |         |            |       |
-|          |        |      |         |         |            |       |
+See https://github.com/hiiamboris/red-formatting/discussions for design chat related to functions.
+
+|         Function         | Design | Code | Purpose | Overall | L10N req'd | Notes |
+|--------------------------|--------|------|---------|---------|------------|-------|
+| as-ordinal               |        |      |         |         |            |       |
+| format-bytes             |        |      |         |         |            |       |
+| form-logic               |        |      |         |         |            |       |
+| format-number-with-style |        |      |         |         |            |       |
+| format-number-with-mask  |        |      |         |         |            |       |
+| format-number-via-masks  |        |      |         |         |            |       |
+| format-date-time         |        |      |         |         |            |       |
+| capitalize               |        |      |         |         |            |       |
+| form-num-ex              |        |      |         |         |            |       |
+| format-string            |        |      |         |         |            |       |
+| form-num-with-group-seps |        |      |         |         |            |       |
+| format-number-by-width   |        |      |         |         |            |       |
 |          |        |      |         |         |            |       |
 |          |        |      |         |         |            |       |
 |          |        |      |         |         |            |       |
@@ -23,6 +29,13 @@ The goal here is to help prioritize work and do an initial release of *some* fun
 |          |        |      |         |         |            |       |
 |          |        |      |         |         |            |       |
 
+# Additional function ideas
+
+|        Function        | Design | Code | Purpose | Overall | L10N req'd | Notes |
+|------------------------|--------|------|---------|---------|------------|-------|
+| basic-number-formatter |        |      |         |         |            |       |
+| format-binary          |        |      |         |         |            |       |
+| parse-format           |        |      |         |         |            |       |
 
 # Priority Task List
 
