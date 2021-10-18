@@ -46,4 +46,20 @@ See https://github.com/hiiamboris/red-formatting/discussions for design chat rel
 -
 -
 
+# Phase 1
+
+```
+set 'format function [
+	value [number! date! time! logic!]		; 1*
+	fmt   [word! string!] "Named or custom format"	; 2*
+]
+```
+
+1) We can add `logic!` on pass 2, but while https://github.com/hiiamboris/red-formatting/discussions/12 notes L10N, is that critical here? We can add it later, and because of the interface, people can easily provide their own values in the meantime. We want L10N, but there may also be an English bias many places in Red.
+
+2) If we include `logic!`, we need `word!` support for the format, and should also update `mold-logic`3* to take that as a param, rather than using refinements. We can leave out the short/med/long named formats for dates, but I think named standards formats 4*, e.g. ISO8601, are important to include.
+
+3) If we have both `form-logic` and `mold-logic`, how do we select the `mold` version? And if we want to support `mold/all` as well, that's another branch. This being `format`, it may be best to leave `mold-logic` out, providing it as a standalone function.
+
+4) This again raises the question of how to add named formats. If they are just in code, but if we put them in a `system/catalog` map, refactoring the func as a comment notes, it's just a mapping of name to mask.
 
