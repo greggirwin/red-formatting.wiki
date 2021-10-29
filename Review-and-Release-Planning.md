@@ -42,9 +42,16 @@ See https://github.com/hiiamboris/red-formatting/discussions for design chat rel
 
 # Priority Task List
 
--
--
--
+0. Stash format/master branch somewhere, start with a clean master branch and let it contain up to date code only
+1. Fill locale data for enUS locale, and maybe special Red locale (for ourselves) that delegates most things to enUS but uses coders' conventions
+2. Write general purpose number formatter https://github.com/hiiamboris/red-formatting/discussions/11
+3. Write excessive tests for masked number & date formatters
+4. Write masked number & date formatters code so tests are passing
+5. Write the entry point https://github.com/hiiamboris/red-formatting/discussions/21 and a few tests for it
+6. Add another language locale and adapt everything so it works for it too, write some tests, update design if necessary
+7. Repeat 6 for a few most common locales, or for all available, and likely make it separate files for inclusion
+8. Advertise on red/red channel and in blog
+9. Add more formatting functions
 
 # Phase 1
 
